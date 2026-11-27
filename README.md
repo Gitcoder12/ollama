@@ -362,3 +362,9 @@ console.log(response.message.content);
 - Running a local language model for private question answering
 - Connecting a local model to a coding assistant
 - Calling a locally hosted model through the REST API
+
+---
+
+## Repository navigation
+
+[Alphabetical file index](FILE_INDEX.md)
